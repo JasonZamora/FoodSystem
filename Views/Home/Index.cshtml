@@ -1,0 +1,79 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+    <div class="container-fluid">
+        <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">FoodSystem</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+            <ul class="navbar-nav flex-grow-1">
+                <li class="nav-item">
+                    <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Index">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="CerrarSesion">Cerrar Sesión</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<body>
+    <h1>Bienvenido @ViewData["Nombre"] @ViewData["Apellido"] </h1>
+    <br />
+    <h2>Compras realizadas    </h2>
+    <!--Products-->
+    <table class="table">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Cantidad</th>
+                <th>Producto</th>
+                <th>Total</th>
+                <th>Fecha</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row">1</th>
+                <td>1 lb</td>
+                <td>Pollo fresco</td>
+                <td>Q.12.00</td>
+                <td>2025-08-24</td>
+            </tr>
+            <tr>
+                <th scope="row">2</th>
+                <td>2 lb</td>
+                <td>Carne de cerdo</td>
+                <td>Q.10.50</td>
+                <td>2025-08-24</td>
+            </tr>
+            <tr>
+                <th scope="row">3</th>
+                <td>500 g</td>
+                <td>Queso cheddar</td>
+                <td>Q.8.75</td>
+                <td>2025-08-24</td>
+            </tr>
+            <tr>
+                <th scope="row">4</th>
+                <td>1 kg</td>
+                <td>Arroz integral</td>
+                <td>Q.15.00</td>
+                <td>2025-08-24</td>
+            </tr>
+            <tr>
+                <th scope="row">5</th>
+                <td>250 g</td>
+                <td>Mantequilla</td>
+                <td>Q.9.50</td>
+                <td>2025-08-24</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
